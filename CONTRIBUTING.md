@@ -19,7 +19,7 @@ We aim to follow [ColPrac](https://github.com/SciML/ColPrac), with room for pack
 
 ## Licensing and credit
 
-When you contribute, you make your changes available under the license for that part of the repository.
+When you contribute, make sure your changes are available under the license for that part of the repository.
 Some repositories use different licenses for code and documentation, so check which one applies before opening a pull request.
 
 Give people credit for their work, whether they wrote code, improved the docs, or mentored someone.
